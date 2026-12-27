@@ -16,7 +16,7 @@ The script copies one way, from this repository to the machine. It never reads a
 
 You need VS Code with its `code` command on `PATH`, and [PowerShell 7.4 or later](https://learn.microsoft.com/powershell/scripting/install/installing-powershell).
 
-1. Clone this repository and open PowerShell 7 in it.
+1. Clone this repository, or download it as a ZIP file, and open PowerShell 7 in it. Reading it needs no GitHub sign-in once it is public.
 2. Add any settings only this machine needs, such as a proxy, to `settings/local.json`. Git ignores that file.
 3. Close every VS Code window.
 4. Preview the changes:
@@ -56,7 +56,7 @@ A later file replaces a setting from an earlier one: base, profile, trusted mach
 
 Changes made in VS Code on my own PCs don't reach this repository. Copy the ones worth sharing by hand.
 
-Keep these out of the repository: `mcp.json` (it holds a private Home Assistant address), API keys, network addresses, and paths that exist on only one machine.
+This repository may be public. Keep these out of it: `mcp.json`, API keys, internal addresses, anything from an employer, and paths that exist on only one machine.
 
 ## Undo
 
