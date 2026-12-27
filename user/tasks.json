@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Sort Keybindings",
+            "detail": "Sorts user keybindings.json fields (key, command, when, others) and array entries alphabetically. Outputs to a temporary file for review. Copy the contents of this file to keybindings.json when ready.",
+            "type": "shell",
+            "command": "Get-Content \"${env:APPDATA}/Code/User/keybindings.json\" -Raw | jq 'map(to_entries | sort_by(if .key == \\\"key\\\" then \\\"0\\\" elif .key == \\\"command\\\" then \\\"1\\\" elif .key == \\\"when\\\" then \\\"2\\\" else \\\"3\\\" + .key end) | from_entries) | sort_by(tostring)' > \"${env:APPDATA}/Code/User/keybindings.sorted.json\"; if ($LASTEXITCODE -eq 0) { code \"${env:APPDATA}/Code/User/keybindings.sorted.json\" }",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "options": {
+                "shell": {
+                    "executable": "pwsh.exe",
+                    "args": [
+                        "-NoProfile",
+                        "-Command"
+                    ]
+                }
+            }
+        }
+    ]
+}

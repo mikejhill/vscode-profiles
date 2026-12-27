@@ -1,0 +1,316 @@
+{
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[github-actions-workflow]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "[markdown]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.tabSize": 2,
+        "prettier.tabWidth": 2
+    },
+    "[skill]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.tabSize": 2,
+        "prettier.tabWidth": 2
+    },
+    "[svg]": {
+        "editor.defaultFormatter": "jock.svg"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "AutoHotkey2.AutoLibInclude": "All",
+    "chat.agent.sandbox.enabled": "on",
+    "chat.agent.thinking.phrases": {
+        "mode": "append",
+        "phrases": [
+            "Bribing the hamster",
+            "Reticulating splines",
+            "Untangling the spaghetti"
+        ]
+    },
+    "chat.agent.thinkingStyle": "collapsedPreview",
+    "chat.agentFilesLocations": {
+        "~/.copilot/agents": true
+    },
+    "chat.agentHost.codexAgent.enabled": true,
+    "chat.agentSessionProjection.enabled": true,
+    "chat.agentSessions.showExternal": "last30Days",
+    "chat.agentSkillsLocations": {
+        "~/.claude/skills": false
+    },
+    "chat.checkpoints.showFileChanges": true,
+    "chat.editing.confirmEditRequestRemoval": false,
+    "chat.editing.explainChanges.enabled": true,
+    "chat.editor.codex.preferAgentHost": true,
+    "chat.editor.fontSize": 12,
+    "chat.editorAssociations": {
+        "*.md": "vscode.markdown.preview.editor"
+    },
+    "chat.experimental.useSkillAdherencePrompt": true,
+    "chat.hookFilesLocations": {
+        "~/.claude/settings.json": false
+    },
+    "chat.instructionsFilesLocations": {
+        "~/.claude/rules": false
+    },
+    "chat.mcp.autostart": "newAndOutdated",
+    "chat.mcp.gallery.enabled": true,
+    "chat.promptFilesLocations": {
+        "~/.copilot/prompts": true
+    },
+    "chat.sessionSync.enabled": true,
+    "chat.subagents.allowInvocationsFromSubagents": true,
+    "chat.tips.enabled": false,
+    "chat.tools.terminal.outputLocation": "terminal",
+    "chat.tools.terminal.preventShellHistory": false,
+    "chat.useNestedAgentsMdFiles": true,
+    "chat.viewSessions.orientation": "stacked",
+    "chatgpt.followUpQueueMode": "steer",
+    "claudeCode.disableLoginPrompt": true,
+    "claudeCode.hideOnboarding": true,
+    "debug.console.acceptSuggestionOnEnter": "on",
+    "debug.console.historySuggestions": false,
+    "debug.disassemblyView.showSourceCode": false,
+    "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+    "editor.fontSize": 12,
+    "editor.formatOnSave": true,
+    "editor.guides.bracketPairs": true,
+    "editor.minimap.showSlider": "always",
+    "editor.multiCursorModifier": "ctrlCmd",
+    "editor.stickyScroll.enabled": false,
+    "editor.wordWrap": "on",
+    "editor.wordWrapColumn": 120,
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmPasteNative": false,
+    "files.associations": {
+        ".kopiaignore": "ignore",
+        ".vscodeignore-dev": "plaintext"
+    },
+    "files.autoSave": "afterDelay",
+    "files.exclude": {
+        "**/.git": false,
+        "**/.hg": false,
+        "**/.svn": false
+    },
+    "files.hotExit": "onExitAndWindowClose",
+    "git.allowForcePush": true,
+    "git.confirmSync": false,
+    "git.enableCommitSigning": true,
+    "git.enableSmartCommit": true,
+    "git.openRepositoryInParentFolders": "always",
+    "git.pruneOnFetch": true,
+    "git.rebaseWhenSync": true,
+    "git.supportCancellation": true,
+    "github.copilot.chat.agentDebugLog.fileLogging.enabled": true,
+    "github.copilot.chat.anthropic.tools.websearch.enabled": true,
+    "github.copilot.chat.anthropic.tools.websearch.maxUses": 20,
+    "github.copilot.chat.claudeAgent.enabled": true,
+    "github.copilot.chat.codesearch.enabled": true,
+    "github.copilot.chat.enableUserPreferences": true,
+    "github.copilot.chat.githubMcpServer.enabled": true,
+    "github.copilot.chat.githubMcpServer.toolsets": [
+        "default",
+        "actions",
+        "git",
+        "copilot"
+    ],
+    "github.copilot.chat.searchSubagent.enabled": true,
+    "github.copilot.chat.searchSubagent.toolCallLimit": 12,
+    "github.copilot.chat.switchAgent.enabled": true,
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": true,
+        "skill": false,
+        "python": true
+    },
+    "inlineChat.affordance": "gutter",
+    "inlineChat.defaultModel": "Auto (copilot)",
+    "js/ts.format.semicolons": "remove",
+    "js/ts.updateImportsOnFileMove.enabled": "always",
+    "markdown-pdf.footerTemplate": "<span></span>",
+    "markdown-pdf.format": "Letter",
+    "markdown-pdf.headerTemplate": "<span></span>",
+    "markdown-pdf.margin.bottom": "0.6in",
+    "markdown-pdf.margin.left": "0.6in",
+    "markdown-pdf.margin.right": "0.6in",
+    "markdown-pdf.margin.top": "0.6in",
+    "markdown.preview.doubleClickToSwitchToEditor": true,
+    "markdown.preview.fontSize": 12,
+    "markdown.preview.lineHeight": 1.2,
+    "markdown.updateLinksOnFileMove.enabled": "always",
+    "markdown.validate.enabled": true,
+    "outline.showConstructors": false,
+    "outline.showEnumMembers": false,
+    "outline.showEvents": false,
+    "outline.showKeys": false,
+    "powershell.promptToUpdatePowerShell": false,
+    "Prettier-SQL.tabSizeOverride": 4,
+    "prettier.tabWidth": 4,
+    "projectManager.any.baseFolders": [
+        "~\\Projects\\"
+    ],
+    "projectManager.any.maxDepthRecursion": 1,
+    "projectManager.supportSymlinksOnBaseFolders": true,
+    "python.analysis.typeCheckingMode": "strict",
+    "python.terminal.activateEnvironment": false,
+    "search.exclude": {
+        "**/.DS_Store": true,
+        "**/.git": true,
+        "**/.hg": true,
+        "**/.svn": true,
+        "**/Thumbs.db": true
+    },
+    "security.promptForLocalFileProtocolHandling": false,
+    "shellformat.useEditorConfig": true,
+    "telemetry.telemetryLevel": "off",
+    "terminal.integrated.allowChords": false,
+    "terminal.integrated.commandsToSkipShell": [
+        "outline.focus",
+        "timeline.focus",
+        "workbench.action.terminal.focus",
+        "workbench.action.terminal.toggleTerminal",
+        "workbench.action.toggleSidebarVisibility",
+        "workbench.explorer.fileView.focus",
+        "workbench.scm.history.focus",
+        "workbench.view.debug",
+        "workbench.view.scm",
+        "workbench.view.testing.focus",
+        "workbench.action.terminal.newWithProfile",
+        "workbench.action.moveEditorToBelowGroup",
+        "workbench.action.moveEditorToLeftGroup",
+        "workbench.action.moveEditorToRightGroup",
+        "workbench.action.moveEditorToAboveGroup",
+        "workbench.action.files.newUntitledFile"
+    ],
+    "terminal.integrated.confirmOnKill": "never",
+    "terminal.integrated.copyOnSelection": true,
+    "terminal.integrated.persistentSessionReviveProcess": "onExitAndWindowClose",
+    "terminal.integrated.profiles.windows": {
+        "Copilot CLI": {
+            "args": [
+                "-NoLogo",
+                "-NoExit",
+                "-Command",
+                "copilot"
+            ],
+            "path": "pwsh.exe"
+        }
+    },
+    "terminal.integrated.scrollback": 3000,
+    "terminal.integrated.suggest.selectionMode": "always",
+    "terminal.integrated.suggest.upArrowNavigatesHistory": false,
+    "terminal.integrated.tabs.hideCondition": "never",
+    "terminal.integrated.tabs.location": "left",
+    "terraform.languageServer.ignoreSingleFileWarning": true,
+    "update.showReleaseNotes": false,
+    "vim.commandLineModeKeyBindings": [],
+    "vim.handleKeys": {
+        "<C-r>": true,
+        "<C-d>": true,
+        "<C-u>": true
+    },
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+            "before": [
+                "j"
+            ],
+            "commands": [
+                "cursorDown"
+            ]
+        },
+        {
+            "before": [
+                "k"
+            ],
+            "commands": [
+                "cursorUp"
+            ]
+        },
+        {
+            "after": [
+                "g",
+                "0"
+            ],
+            "before": [
+                "0"
+            ]
+        },
+        {
+            "before": [
+                "$"
+            ],
+            "commands": [
+                "cursorEnd"
+            ]
+        }
+    ],
+    "vim.useCtrlKeys": false,
+    "vsicons.dontShowNewVersionMessage": true,
+    "window.autoDetectColorScheme": true,
+    "window.commandCenter": false,
+    "window.newWindowDimensions": "maximized",
+    "window.newWindowProfile": "Lightweight",
+    "window.restoreWindows": "preserve",
+    "window.title": "${rootName}${separator}${activeEditorMedium}${separator}${profileName}",
+    "window.zoomPerWindow": false,
+    "workbench.browser.dataStorage": "workspace",
+    "workbench.browser.openLocalhostLinks": true,
+    "workbench.colorTheme": "Light 2026",
+    "workbench.commandPalette.showAskInChat": false,
+    "workbench.editor.autoLockGroups": {
+        "imagePreview.previewEditor": true,
+        "mainThreadWebview-markdown.preview": true,
+        "vscode.audioPreview": true,
+        "vscode.videoPreview": true
+    },
+    "workbench.editor.editorActionsLocation": "titleBar",
+    "workbench.editor.enablePreviewFromQuickOpen": true,
+    "workbench.editor.focusRecentEditorAfterClose": false,
+    "workbench.editor.scrollToSwitchTabs": true,
+    "workbench.editor.tabSizing": "shrink",
+    "workbench.editor.tabSizingFixedMinWidth": 38,
+    "workbench.editor.useModal": "off",
+    "workbench.editor.wrapTabs": true,
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.svg": "default",
+        "*.md": "vscode.markdown.editor"
+    },
+    "workbench.layoutControl.enabled": false,
+    "workbench.localHistory.maxFileEntries": 200,
+    "workbench.localHistory.maxFileSize": 1024,
+    "workbench.secondarySideBar.defaultVisibility": "visible",
+    "workbench.settings.alwaysShowAdvancedSettings": true,
+    "workbench.startupEditor": "none",
+    "yaml.disableSchemaDetection": [
+        "**/docker-compose.yml",
+        "**/docker-compose.yaml",
+        "**/docker-compose.*.yml",
+        "**/docker-compose.*.yaml",
+        "**/compose.yml",
+        "**/compose.yaml",
+        "**/compose.*.yml",
+        "**/compose.*.yaml",
+        "**/.github/workflows/*.yml",
+        "**/.github/workflows/*.yaml",
+        "**/.gitea/workflows/*.yml",
+        "**/.gitea/workflows/*.yaml",
+        "**/.forgejo/workflows/*.yml",
+        "**/.forgejo/workflows/*.yaml"
+    ]
+}

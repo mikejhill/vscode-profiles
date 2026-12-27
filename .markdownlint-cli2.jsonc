@@ -1,0 +1,4 @@
+{
+  // Prose is one line per paragraph; tables cannot wrap.
+  "config": { "MD013": false }
+}

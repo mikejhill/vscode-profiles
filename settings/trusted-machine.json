@@ -1,0 +1,43 @@
+{
+    "chat.agent.maxRequests": 99999,
+    "chat.defaultConfiguration": {
+        "mode": "autopilot",
+        "approvals": "allowAll"
+    },
+    "chat.permissions.default": "autopilot",
+    "chat.tools.terminal.autoApprove": {
+        "awk": true,
+        "cat": true,
+        "dotnet": true,
+        "Get-Item": true,
+        "git add": true,
+        "git check-ignore": true,
+        "git checkout": true,
+        "git commit": true,
+        "git diff": true,
+        "git fetch": true,
+        "git push": false,
+        "git rebase": false,
+        "git remote": true,
+        "git rev-parse": true,
+        "git status": true,
+        "grep": true,
+        "head": true,
+        "mkdir": true,
+        "printf": true,
+        "sed": true,
+        "Test-Path": true,
+        "touch": true,
+        "true": true
+    },
+    "chat.tools.urls.autoApprove": {
+        "https://raw.githubusercontent.com": {
+            "approveRequest": false,
+            "approveResponse": true
+        }
+    },
+    "claudeCode.allowDangerouslySkipPermissions": true,
+    "claudeCode.initialPermissionMode": "auto",
+    "security.workspace.trust.enabled": false,
+    "security.workspace.trust.untrustedFiles": "open"
+}
