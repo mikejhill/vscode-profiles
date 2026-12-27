@@ -1,0 +1,11 @@
+# Settings that Compare-VSCodeProfiles.ps1 ignores because they differ per machine.
+# One name per line; * matches anything. Use "setting > entry" for one entry of a setting.
+# This file is public. Put private names in private-terms.txt instead.
+AutoHotkey2.InterpreterPath
+http.proxy*
+markdown-pdf.styles
+remote.SSH.*
+security.allowedUNCHosts
+settingsSync.*
+terminal.integrated.profiles.windows > Cygwin
+window.zoomLevel

@@ -35,3 +35,6 @@ out/
 ### Project-Specific Rules
 # Settings for one machine only
 settings/local.json
+
+# Names that must never be published, one per line
+private-terms.txt

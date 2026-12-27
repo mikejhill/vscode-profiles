@@ -2,7 +2,7 @@
 
 My VS Code setup for machines that don't use my Settings Sync: work machines, VMs, and new installs. My own PCs get the same setup through Settings Sync.
 
-The script copies one way, from this repository to the machine. It never reads anything back, so an employer's settings can't end up here.
+`Install-VSCodeProfiles.ps1` copies this repository to a machine. `Compare-VSCodeProfiles.ps1` shows how my own PC differs, so I can update the repository. Neither one commits or pushes.
 
 ## Profiles
 
@@ -48,13 +48,36 @@ The table at the end lists any extension that is missing, or installed but not i
 | `settings/base.json` | Settings shared by all profiles |
 | `settings/default.json`, `settings/development.json` | Settings for one profile |
 | `settings/trusted-machine.json` | AI permission settings, applied only with `-TrustedMachine` |
-| `settings/local.json` | Settings for this machine only, applied last |
+| `settings/local.json` | Settings for this machine only, applied last; ignored by Git |
+| `settings/excluded.txt` | Settings that the comparison ignores because they differ per machine |
 | `extensions/*.txt` | Extension IDs for each profile, one per line |
 | `user/` | Keyboard shortcuts, tasks, and snippets |
+| `private-terms.txt` | Names that must never be published, one per line; ignored by Git |
 
 A later file replaces a setting from an earlier one: base, profile, trusted machine, then local.
 
-Changes made in VS Code on my own PCs don't reach this repository. Copy the ones worth sharing by hand.
+### Copy Changes From VS Code
+
+Run this on a personal PC, not a work machine. VS Code can stay open.
+
+1. List employer names, PC names, and similar in `private-terms.txt`, so they are never copied.
+2. See what differs. Add `| Format-List` for full values:
+
+   ```powershell
+   .\Compare-VSCodeProfiles.ps1
+   ```
+
+3. Copy the differences into this repository's files:
+
+   ```powershell
+   .\Compare-VSCodeProfiles.ps1 -Update
+   ```
+
+4. Read `git diff`, undo anything that shouldn't be public, then commit and push.
+
+Anything that looks private stays out and is marked `Held back`: credentials, email and network addresses, URLs, file paths, this PC's user and computer names, and `private-terms.txt` entries. The check can't recognize everything, so step 4 matters. To publish a held-back item anyway, edit the file by hand. To stop seeing one, add it to `settings/excluded.txt`, unless its name is private.
+
+### Keep Out
 
 This repository is public. Keep these out of it: `mcp.json`, API keys, internal addresses, anything from an employer, and paths that exist on only one machine.
 
