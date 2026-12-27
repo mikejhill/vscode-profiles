@@ -7,7 +7,6 @@
     "chat.permissions.default": "autopilot",
     "chat.tools.terminal.autoApprove": {
         "awk": true,
-        "cat": true,
         "dotnet": true,
         "Get-Item": true,
         "git add": true,
@@ -21,8 +20,6 @@
         "git remote": true,
         "git rev-parse": true,
         "git status": true,
-        "grep": true,
-        "head": true,
         "mkdir": true,
         "printf": true,
         "sed": true,

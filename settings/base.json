@@ -30,7 +30,6 @@
     "[typescript]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
-    "AutoHotkey2.AutoLibInclude": "All",
     "chat.agent.sandbox.enabled": "on",
     "chat.agent.thinking.phrases": {
         "mode": "append",
@@ -91,7 +90,6 @@
     "editor.multiCursorModifier": "ctrlCmd",
     "editor.stickyScroll.enabled": false,
     "editor.wordWrap": "on",
-    "editor.wordWrapColumn": 120,
     "explorer.confirmDelete": false,
     "explorer.confirmDragAndDrop": false,
     "explorer.confirmPasteNative": false,
@@ -142,13 +140,6 @@
     "inlineChat.defaultModel": "Auto (copilot)",
     "js/ts.format.semicolons": "remove",
     "js/ts.updateImportsOnFileMove.enabled": "always",
-    "markdown-pdf.footerTemplate": "<span></span>",
-    "markdown-pdf.format": "Letter",
-    "markdown-pdf.headerTemplate": "<span></span>",
-    "markdown-pdf.margin.bottom": "0.6in",
-    "markdown-pdf.margin.left": "0.6in",
-    "markdown-pdf.margin.right": "0.6in",
-    "markdown-pdf.margin.top": "0.6in",
     "markdown.preview.doubleClickToSwitchToEditor": true,
     "markdown.preview.fontSize": 12,
     "markdown.preview.lineHeight": 1.2,
@@ -158,25 +149,17 @@
     "outline.showEnumMembers": false,
     "outline.showEvents": false,
     "outline.showKeys": false,
-    "powershell.promptToUpdatePowerShell": false,
-    "Prettier-SQL.tabSizeOverride": 4,
-    "prettier.tabWidth": 4,
     "projectManager.any.baseFolders": [
         "~\\Projects\\"
     ],
     "projectManager.any.maxDepthRecursion": 1,
     "projectManager.supportSymlinksOnBaseFolders": true,
-    "python.analysis.typeCheckingMode": "strict",
-    "python.terminal.activateEnvironment": false,
     "search.exclude": {
-        "**/.DS_Store": true,
         "**/.git": true,
         "**/.hg": true,
-        "**/.svn": true,
-        "**/Thumbs.db": true
+        "**/.svn": true
     },
     "security.promptForLocalFileProtocolHandling": false,
-    "shellformat.useEditorConfig": true,
     "telemetry.telemetryLevel": "off",
     "terminal.integrated.allowChords": false,
     "terminal.integrated.commandsToSkipShell": [
@@ -216,7 +199,6 @@
     "terminal.integrated.suggest.upArrowNavigatesHistory": false,
     "terminal.integrated.tabs.hideCondition": "never",
     "terminal.integrated.tabs.location": "left",
-    "terraform.languageServer.ignoreSingleFileWarning": true,
     "update.showReleaseNotes": false,
     "vim.commandLineModeKeyBindings": [],
     "vim.handleKeys": {
@@ -260,7 +242,6 @@
         }
     ],
     "vim.useCtrlKeys": false,
-    "vsicons.dontShowNewVersionMessage": true,
     "window.autoDetectColorScheme": true,
     "window.commandCenter": false,
     "window.newWindowDimensions": "maximized",
@@ -296,21 +277,5 @@
     "workbench.localHistory.maxFileSize": 1024,
     "workbench.secondarySideBar.defaultVisibility": "visible",
     "workbench.settings.alwaysShowAdvancedSettings": true,
-    "workbench.startupEditor": "none",
-    "yaml.disableSchemaDetection": [
-        "**/docker-compose.yml",
-        "**/docker-compose.yaml",
-        "**/docker-compose.*.yml",
-        "**/docker-compose.*.yaml",
-        "**/compose.yml",
-        "**/compose.yaml",
-        "**/compose.*.yml",
-        "**/compose.*.yaml",
-        "**/.github/workflows/*.yml",
-        "**/.github/workflows/*.yaml",
-        "**/.gitea/workflows/*.yml",
-        "**/.gitea/workflows/*.yaml",
-        "**/.forgejo/workflows/*.yml",
-        "**/.forgejo/workflows/*.yaml"
-    ]
+    "workbench.startupEditor": "none"
 }

@@ -1,4 +1,36 @@
 {
+    "AutoHotkey2.AutoLibInclude": "All",
     "chat.disableAIFeatures": true,
-    "workbench.iconTheme": "vscode-icons"
+    "markdown-pdf.footerTemplate": "<span></span>",
+    "markdown-pdf.format": "Letter",
+    "markdown-pdf.headerTemplate": "<span></span>",
+    "markdown-pdf.margin.bottom": "0.6in",
+    "markdown-pdf.margin.left": "0.6in",
+    "markdown-pdf.margin.right": "0.6in",
+    "markdown-pdf.margin.top": "0.6in",
+    "powershell.promptToUpdatePowerShell": false,
+    "Prettier-SQL.tabSizeOverride": 4,
+    "prettier.tabWidth": 4,
+    "python.analysis.typeCheckingMode": "strict",
+    "python.terminal.activateEnvironment": false,
+    "shellformat.useEditorConfig": true,
+    "terraform.languageServer.ignoreSingleFileWarning": true,
+    "vsicons.dontShowNewVersionMessage": true,
+    "workbench.iconTheme": "vscode-icons",
+    "yaml.disableSchemaDetection": [
+        "**/docker-compose.yml",
+        "**/docker-compose.yaml",
+        "**/docker-compose.*.yml",
+        "**/docker-compose.*.yaml",
+        "**/compose.yml",
+        "**/compose.yaml",
+        "**/compose.*.yml",
+        "**/compose.*.yaml",
+        "**/.github/workflows/*.yml",
+        "**/.github/workflows/*.yaml",
+        "**/.gitea/workflows/*.yml",
+        "**/.gitea/workflows/*.yaml",
+        "**/.forgejo/workflows/*.yml",
+        "**/.forgejo/workflows/*.yaml"
+    ]
 }

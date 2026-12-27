@@ -305,26 +305,28 @@ function Sync-Extension {
   [CmdletBinding(SupportsShouldProcess)]
   param([CodeInstallation]$Code, [string]$ProfileName, [string[]]$Wanted, [switch]$Prune)
 
-  $missing = @($Wanted | Where-Object { $_ -notin $Code.InstalledExtensions($ProfileName) })
+  $installed = $Code.InstalledExtensions($ProfileName)
+  $missing = @($Wanted | Where-Object { $_ -notin $installed })
   if ($missing.Count -and $PSCmdlet.ShouldProcess("$ProfileName profile", "Install $($missing.Count) extensions")) {
     $Code.ChangeExtensions($ProfileName, '--install-extension', $missing)
     # One bad extension can stop the batch, so retry the rest one at a time.
-    foreach ($id in @($missing | Where-Object { $_ -notin $Code.InstalledExtensions($ProfileName) })) {
-      $Code.ChangeExtensions($ProfileName, '--install-extension', @($id))
-    }
+    $installed = $Code.InstalledExtensions($ProfileName)
+    $retry = @($missing | Where-Object { $_ -notin $installed })
+    foreach ($id in $retry) { $Code.ChangeExtensions($ProfileName, '--install-extension', @($id)) }
+    if ($retry.Count) { $installed = $Code.InstalledExtensions($ProfileName) }
   }
 
   # Extensions that others depend on only uninstall after those are gone.
   $previous = -1
-  $extra = @($Code.InstalledExtensions($ProfileName) | Where-Object { $_ -notin $Wanted })
+  $extra = @($installed | Where-Object { $_ -notin $Wanted })
   while ($Prune -and $extra.Count -and $extra.Count -ne $previous -and
     $PSCmdlet.ShouldProcess("$ProfileName profile", "Uninstall $($extra -join ', ')")) {
     $previous = $extra.Count
     foreach ($id in $extra) { $Code.ChangeExtensions($ProfileName, '--uninstall-extension', @($id)) }
-    $extra = @($Code.InstalledExtensions($ProfileName) | Where-Object { $_ -notin $Wanted })
+    $installed = $Code.InstalledExtensions($ProfileName)
+    $extra = @($installed | Where-Object { $_ -notin $Wanted })
   }
 
-  $installed = $Code.InstalledExtensions($ProfileName)
   [pscustomobject]@{
     Profile = $ProfileName
     Wanted  = $Wanted.Count
