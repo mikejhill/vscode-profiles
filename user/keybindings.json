@@ -1119,11 +1119,6 @@
     },
     {
         "key": "ctrl+shift+s",
-        "command": "workbench.action.chat.focusAgentSessionsViewer",
-        "when": "terminalFocus && terminalShellType == 'copilot' && chatIsEnabled && !isSessionsWindow"
-    },
-    {
-        "key": "ctrl+shift+s",
         "command": "chatgpt.sidebarSecondaryView.focus",
         "when": "editorAreaFocus && activeCustomEditorId == 'chatgpt.conversationEditor' && !isSessionsWindow"
     },
@@ -1296,7 +1291,7 @@
     },
     {
         "key": "ctrl+shift+v",
-        "command": "github.copilot.cli.newSession"
+        "command": "workbench.action.openChat"
     },
     {
         "key": "ctrl+7",
