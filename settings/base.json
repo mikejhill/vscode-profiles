@@ -71,7 +71,7 @@
     "chat.viewSessions.openChatIn": "editorArea",
     "chat.viewSessions.orientation": "stacked",
     "chatgpt.followUpQueueMode": "queue",
-    "claudeCode.disableLoginPrompt": true,
+    "claudeCode.disableLoginPrompt": false,
     "claudeCode.hideOnboarding": true,
     "claudeCode.openSessionsInActiveGroup": true,
     "claudeCode.systemNotifications": true,

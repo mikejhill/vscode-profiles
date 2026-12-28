@@ -1,6 +1,6 @@
 {
     "AutoHotkey2.AutoLibInclude": "All",
-    "chat.disableAIFeatures": true,
+    "chat.disableAIFeatures": false,
     "markdown-pdf.footerTemplate": "<span></span>",
     "markdown-pdf.format": "Letter",
     "markdown-pdf.headerTemplate": "<span></span>",
