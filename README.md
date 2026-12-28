@@ -8,9 +8,9 @@ My VS Code setup for machines that don't use my Settings Sync: work machines, VM
 
 | Profile | Purpose | Contents |
 | --- | --- | --- |
-| Default | Lean base for working with AI agents | 8 extensions |
+| Default | Lean base for working with AI agents | 7 extensions |
 | Lightweight | What new windows open with | Inherits everything from Default |
-| Development | Coding by hand | 45 extensions and its own settings; inherits Default's shortcuts, snippets, and tasks |
+| Development | Coding by hand | 44 extensions and its own settings; inherits Default's shortcuts, snippets, and tasks |
 
 ## Set Up a Machine
 

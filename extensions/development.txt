@@ -16,7 +16,6 @@ hashicorp.terraform
 inferrinizzard.prettier-sql-vscode
 ionutvmi.reg
 jock.svg
-k--kato.intellij-idea-keybindings
 mads-hartmann.bash-ide-vscode
 mechatroner.rainbow-csv
 mikejhill.vscode-editor-switcher

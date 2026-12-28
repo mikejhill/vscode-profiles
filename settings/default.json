@@ -1,4 +1,6 @@
 {
     "extensions.ignoreRecommendations": true,
+    "projectManager.tags": [],
+    "python.useEnvironmentsExtension": true,
     "workbench.remoteIndicator.showExtensionRecommendations": false
 }
