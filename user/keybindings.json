@@ -748,6 +748,10 @@
     },
     {
         "key": "ctrl+shift+d",
+        "command": "workbench.action.splitEditorRight"
+    },
+    {
+        "key": "ctrl+shift+d",
         "command": "agentSessions.toggleAgentSessionsSidebar",
         "when": "focusedView == 'workbench.panel.chat.view.copilot'"
     },
@@ -784,11 +788,6 @@
         "key": "ctrl+shift+v",
         "command": "-markdown.showPreview",
         "when": "!notebookEditorFocused && editorLangId =~ /^(markdown|prompt|instructions|chatmode)$/"
-    },
-    {
-        "key": "ctrl+shift+d",
-        "command": "markdown.showPreview",
-        "when": "editorFocus && !notebookEditorFocused && editorLangId =~ /^(markdown|prompt|instructions|chatmode|chatagent|skill)$/"
     },
     {
         "key": "ctrl+shift+w",
@@ -1239,6 +1238,10 @@
     {
         "key": "ctrl+k ctrl+p",
         "command": "git.pullRebase"
+    },
+    {
+        "key": "ctrl+k j",
+        "command": "workbench.action.toggleLockedScrolling"
     },
     {
         "key": "alt+3",
