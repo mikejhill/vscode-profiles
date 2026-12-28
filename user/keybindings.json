@@ -325,15 +325,6 @@
         "command": "workbench.action.moveEditorToAboveGroup"
     },
     {
-        "key": "ctrl+alt+v",
-        "command": "-workbench.action.editorDictation.start",
-        "when": "hasSpeechProvider && !editorReadonly && !speechToTextInProgress"
-    },
-    {
-        "key": "ctrl+alt+v",
-        "command": "github.copilot.cli.newSession"
-    },
-    {
         "key": "ctrl+alt+w",
         "command": "workbench.action.closeOtherEditors"
     },
@@ -1093,14 +1084,6 @@
         "when": "isSessionsWindow && !inChatInput"
     },
     {
-        "key": "ctrl+alt+c",
-        "command": "claude-vscode.primaryEditor.open"
-    },
-    {
-        "key": "ctrl+alt+x",
-        "command": "chatgpt.newCodexPanel"
-    },
-    {
         "key": "shift+alt+c",
         "command": "claude-vscode.insertAtMention"
     },
@@ -1133,6 +1116,16 @@
         "key": "ctrl+shift+s",
         "command": "workbench.action.chat.focusAgentSessionsViewer",
         "when": "inChat && !isSessionsWindow"
+    },
+    {
+        "key": "ctrl+shift+s",
+        "command": "workbench.action.chat.focusAgentSessionsViewer",
+        "when": "terminalFocus && terminalShellType == 'copilot' && chatIsEnabled && !isSessionsWindow"
+    },
+    {
+        "key": "ctrl+shift+s",
+        "command": "chatgpt.sidebarSecondaryView.focus",
+        "when": "editorAreaFocus && activeCustomEditorId == 'chatgpt.conversationEditor' && !isSessionsWindow"
     },
     {
         "key": "ctrl+shift+s",
@@ -1295,30 +1288,15 @@
     },
     {
         "key": "ctrl+shift+c",
-        "command": "claudeVSCodeSidebarSecondary.focus"
-    },
-    {
-        "key": "ctrl+shift+c",
-        "command": "workbench.action.closeAuxiliaryBar",
-        "when": "focusedView =~ /^claudeVSCodeSidebar/"
+        "command": "claude-vscode.primaryEditor.open"
     },
     {
         "key": "ctrl+shift+x",
-        "command": "chatgpt.sidebarSecondaryView.focus"
-    },
-    {
-        "key": "ctrl+shift+x",
-        "command": "workbench.action.closeAuxiliaryBar",
-        "when": "focusedView == 'chatgpt.sidebarSecondaryView'"
+        "command": "chatgpt.newCodexPanel"
     },
     {
         "key": "ctrl+shift+v",
-        "command": "workbench.panel.chat.view.copilot.focus"
-    },
-    {
-        "key": "ctrl+shift+v",
-        "command": "workbench.action.closeAuxiliaryBar",
-        "when": "focusedView == 'workbench.panel.chat.view.copilot'"
+        "command": "github.copilot.cli.newSession"
     },
     {
         "key": "ctrl+7",
