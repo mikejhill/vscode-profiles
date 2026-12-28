@@ -1024,13 +1024,25 @@
     {
         "key": "ctrl+alt+;",
         "command": "reopenActiveEditorWith",
-        "when": "activeEditor == 'workbench.editors.files.textFileEditor' && !notebookEditorFocused && resourceLangId =~ /^(markdown|prompt|instructions|chatagent|skill)$/",
+        "when": "activeEditor == 'workbench.editors.files.textFileEditor' && !notebookEditorFocused && resourceLangId =~ /^(markdown|prompt|instructions|chatagent|skill)$/ || activeCustomEditorId == 'vscode.markdown.preview.editor'",
         "args": "vscode.markdown.editor"
     },
     {
         "key": "ctrl+alt+;",
         "command": "reopenActiveEditorWith",
-        "when": "activeCustomEditorId == 'vscode.markdown.editor' || activeCustomEditorId == 'vscode.markdown.preview.editor'",
+        "when": "activeCustomEditorId == 'vscode.markdown.editor'",
+        "args": "default"
+    },
+    {
+        "key": "ctrl+shift+alt+;",
+        "command": "reopenActiveEditorWith",
+        "when": "activeEditor == 'workbench.editors.files.textFileEditor' && !notebookEditorFocused && resourceLangId =~ /^(markdown|prompt|instructions|chatagent|skill)$/ || activeCustomEditorId == 'vscode.markdown.editor'",
+        "args": "vscode.markdown.preview.editor"
+    },
+    {
+        "key": "ctrl+shift+alt+;",
+        "command": "reopenActiveEditorWith",
+        "when": "activeCustomEditorId == 'vscode.markdown.preview.editor'",
         "args": "default"
     },
     {
