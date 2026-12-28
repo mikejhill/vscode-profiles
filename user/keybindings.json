@@ -1168,6 +1168,41 @@
         "when": "!inQuickInput"
     },
     {
+        "key": "alt+left",
+        "command": "workbench.action.focusLeftGroupWithoutWrap",
+        "when": "editorAreaFocus && activeEditor == 'WebviewEditor' && !inQuickInput"
+    },
+    {
+        "key": "alt+down",
+        "command": "workbench.action.focusBelowGroupWithoutWrap",
+        "when": "editorAreaFocus && activeEditor == 'WebviewEditor' && !inQuickInput"
+    },
+    {
+        "key": "alt+up",
+        "command": "workbench.action.focusAboveGroupWithoutWrap",
+        "when": "editorAreaFocus && activeEditor == 'WebviewEditor' && !inQuickInput"
+    },
+    {
+        "key": "alt+right",
+        "command": "workbench.action.focusRightGroupWithoutWrap",
+        "when": "editorAreaFocus && activeEditor == 'WebviewEditor' && !inQuickInput"
+    },
+    {
+        "key": "alt+left",
+        "command": "workbench.action.focusSideBar",
+        "when": "editorAreaFocus && activeEditor == 'WebviewEditor' && !inQuickInput && sideBarVisible && activeEditorGroupIndex == 1"
+    },
+    {
+        "key": "alt+down",
+        "command": "workbench.action.focusPanel",
+        "when": "editorAreaFocus && activeEditor == 'WebviewEditor' && !inQuickInput && panelVisible && activeEditorGroupLast"
+    },
+    {
+        "key": "alt+right",
+        "command": "workbench.action.focusAuxiliaryBar",
+        "when": "editorAreaFocus && activeEditor == 'WebviewEditor' && !inQuickInput && auxiliaryBarVisible && activeEditorGroupLast"
+    },
+    {
         "key": "shift+alt+left",
         "command": "workbench.action.navigateBack",
         "when": "canNavigateBack"
