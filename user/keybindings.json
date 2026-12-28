@@ -1294,6 +1294,21 @@
         "command": "workbench.action.openChat"
     },
     {
+        "key": "ctrl+shift+alt+c",
+        "command": "claude-vscode.primaryEditor.open",
+        "when": "activeCustomEditorId == 'vscode.markdown.editor'"
+    },
+    {
+        "key": "ctrl+shift+alt+x",
+        "command": "chatgpt.newCodexPanel",
+        "when": "activeCustomEditorId == 'vscode.markdown.editor'"
+    },
+    {
+        "key": "ctrl+shift+alt+v",
+        "command": "workbench.action.openChat",
+        "when": "activeCustomEditorId == 'vscode.markdown.editor'"
+    },
+    {
         "key": "ctrl+7",
         "command": "workbench.action.focusActiveEditorGroup"
     },
