@@ -192,6 +192,9 @@ class CodeInstallation {
   [void] ChangeExtensions([string]$profileName, [string]$option, [string[]]$ids) {
     $PSNativeCommandUseErrorActionPreference = $false
     $arguments = $this._Arguments($profileName)
+    # The lists name every wanted extension, so a pack must not add others, such
+    # as Pylance with the Python extension.
+    if ($option -eq '--install-extension') { $arguments += '--do-not-include-pack-dependencies' }
     foreach ($id in $ids) { $arguments += @($option, $id) }
     & $this.Command @arguments 2>&1 | ForEach-Object { Write-Verbose "$_" }
   }

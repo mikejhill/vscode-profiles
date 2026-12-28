@@ -998,7 +998,7 @@
     },
     {
         "key": "ctrl+k v",
-        "command": "livePreview.start.preview.atFile",
+        "command": "workbench.action.browser.openFile",
         "when": "editorFocus && !notebookEditorFocused && editorLangId =~ /^(html)$/"
     },
     {

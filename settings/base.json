@@ -24,9 +24,6 @@
         "editor.tabSize": 2,
         "prettier.tabWidth": 2
     },
-    "[svg]": {
-        "editor.defaultFormatter": "jock.svg"
-    },
     "[typescript]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
