@@ -58,7 +58,7 @@
     "chat.promptFilesLocations": {
         "~/.copilot/prompts": true
     },
-    "chat.requestQueuing.defaultAction": "queue",
+    "chat.requestQueuing.defaultAction": "steer",
     "chat.sessionSync.enabled": true,
     "chat.subagents.allowInvocationsFromSubagents": true,
     "chat.tips.enabled": false,
@@ -67,7 +67,7 @@
     "chat.useNestedAgentsMdFiles": true,
     "chat.viewSessions.openChatIn": "editorArea",
     "chat.viewSessions.orientation": "stacked",
-    "chatgpt.followUpQueueMode": "queue",
+    "chatgpt.followUpQueueMode": "steer",
     "claudeCode.disableLoginPrompt": false,
     "claudeCode.hideOnboarding": true,
     "claudeCode.openSessionsInActiveGroup": true,
