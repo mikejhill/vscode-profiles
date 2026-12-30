@@ -70,6 +70,7 @@
     "chatgpt.followUpQueueMode": "steer",
     "claudeCode.disableLoginPrompt": false,
     "claudeCode.hideOnboarding": true,
+    "claudeCode.lockEditorGroups": false,
     "claudeCode.openSessionsInActiveGroup": true,
     "claudeCode.systemNotifications": true,
     "debug.console.acceptSuggestionOnEnter": "on",
