@@ -1,4 +1,5 @@
 {
+    "claudeCode.archiveInactiveSessions": 0,
     "extensions.ignoreRecommendations": true,
     "projectManager.tags": [],
     "python.useEnvironmentsExtension": true,
